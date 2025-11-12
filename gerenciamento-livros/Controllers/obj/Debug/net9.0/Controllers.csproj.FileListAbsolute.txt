@@ -1,0 +1,4 @@
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\Controllers\obj\Debug\net9.0\Controllers.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\Controllers\obj\Debug\net9.0\Controllers.AssemblyInfoInputs.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\Controllers\obj\Debug\net9.0\Controllers.AssemblyInfo.cs
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\Controllers\obj\Debug\net9.0\Controllers.csproj.CoreCompileInputs.cache
