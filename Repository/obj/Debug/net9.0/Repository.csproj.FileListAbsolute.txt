@@ -1,0 +1,15 @@
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\bin\Debug\net9.0\Repository.deps.json
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\bin\Debug\net9.0\Repository.dll
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\bin\Debug\net9.0\Repository.pdb
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\bin\Debug\net9.0\Domain.dll
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\bin\Debug\net9.0\Domain.pdb
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\Repository.csproj.AssemblyReference.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\Repository.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\Repository.AssemblyInfoInputs.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\Repository.AssemblyInfo.cs
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\Repository.csproj.CoreCompileInputs.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\Repository.csproj.Up2Date
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\Repository.dll
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\refint\Repository.dll
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\Repository.pdb
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Repository\obj\Debug\net9.0\ref\Repository.dll

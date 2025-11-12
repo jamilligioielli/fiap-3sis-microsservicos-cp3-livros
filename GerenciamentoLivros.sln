@@ -9,6 +9,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Repository", "Repository\Re
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "gerenciamento-livros", "gerenciamento-livros\gerenciamento-livros.csproj", "{402FE301-68D3-41A3-8328-84AC8C18B2CD}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Service", "Service\Service.csproj", "{80817F03-72CB-47E5-B755-77F19484FCFD}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -55,8 +57,23 @@ Global
 		{402FE301-68D3-41A3-8328-84AC8C18B2CD}.Release|x64.Build.0 = Release|Any CPU
 		{402FE301-68D3-41A3-8328-84AC8C18B2CD}.Release|x86.ActiveCfg = Release|Any CPU
 		{402FE301-68D3-41A3-8328-84AC8C18B2CD}.Release|x86.Build.0 = Release|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Debug|x64.Build.0 = Debug|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Debug|x86.Build.0 = Debug|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Release|x64.ActiveCfg = Release|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Release|x64.Build.0 = Release|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Release|x86.ActiveCfg = Release|Any CPU
+		{80817F03-72CB-47E5-B755-77F19484FCFD}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {982F1946-BFA1-4B04-A685-B8A6D41D94F2}
 	EndGlobalSection
 EndGlobal

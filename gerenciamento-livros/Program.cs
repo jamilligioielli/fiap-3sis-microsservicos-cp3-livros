@@ -1,6 +1,7 @@
 using System.Net;
 using Microsoft.EntityFrameworkCore;
 using Repository;
+using Service;
 
 
 var builder = WebApplication.CreateBuilder(args);
@@ -8,6 +9,12 @@ var builder = WebApplication.CreateBuilder(args);
 builder.Services.AddControllers();
 builder.Services.AddOpenApi();
 builder.Services.AddEndpointsApiExplorer();
+
+builder.Services
+    .AddScoped<ILivroUsuarioService, LivroUsuarioService>()
+    .AddScoped<ILivroRepository, LivroRepository>()
+    .AddScoped<IUsuarioRepository, UsuarioRepository>()
+    .AddDbContext<DatabaseContext>(opt => opt.UseInMemoryDatabase("cp3"));
 
 var app = builder.Build();
 
@@ -36,7 +43,7 @@ app.UseExceptionHandler(errorApp =>
                 timestamp = DateTime.UtcNow,
                 requestId = context.TraceIdentifier
             };
-
+              
             await context.Response.WriteAsync(System.Text.Json.JsonSerializer.Serialize(errorResponse));
         }
     });

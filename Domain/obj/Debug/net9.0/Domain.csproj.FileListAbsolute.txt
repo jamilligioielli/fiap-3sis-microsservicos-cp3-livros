@@ -1,0 +1,11 @@
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\bin\Debug\net9.0\Domain.deps.json
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\bin\Debug\net9.0\Domain.dll
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\bin\Debug\net9.0\Domain.pdb
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\obj\Debug\net9.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\obj\Debug\net9.0\Domain.AssemblyInfoInputs.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\obj\Debug\net9.0\Domain.AssemblyInfo.cs
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\obj\Debug\net9.0\Domain.csproj.CoreCompileInputs.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\obj\Debug\net9.0\Domain.dll
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\obj\Debug\net9.0\refint\Domain.dll
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\obj\Debug\net9.0\Domain.pdb
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\Domain\obj\Debug\net9.0\ref\Domain.dll

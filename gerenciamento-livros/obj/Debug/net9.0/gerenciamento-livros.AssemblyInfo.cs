@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("gerenciamento-livros")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f90f15c360d588e6a666cb1a53406404c015e057")]
 [assembly: System.Reflection.AssemblyProductAttribute("gerenciamento-livros")]
 [assembly: System.Reflection.AssemblyTitleAttribute("gerenciamento-livros")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

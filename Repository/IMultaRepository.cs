@@ -7,5 +7,6 @@ public interface IMultaRepository
     void AddMulta(Multa multa);
     
     bool UpdateMultaStatus(int idEmprestimo, StatusMulta status);
+    IEnumerable<Multa> GetMultasPendentesEmprestimo(int idEmprestimo);
 }
 

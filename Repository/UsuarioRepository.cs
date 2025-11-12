@@ -3,14 +3,26 @@
 namespace Repository;
 public class UsuarioRepository : IUsuarioRepository
 {
+    private readonly DatabaseContext _context;
+
+    public UsuarioRepository(DatabaseContext context)
+    {
+        _context = context;
+    }
     public void AddUsuario(Usuario usuario)
     {
-        throw new NotImplementedException();
+        _context.Usuarios.Add(usuario);
+        _context.SaveChanges();
     }
 
     public IEnumerable<Usuario> GetAllUsuarios()
     {
-        throw new NotImplementedException();
+        return _context.Usuarios.ToList();
+    }
+
+    public Usuario GetUsuario(int id)
+    {
+        return _context.Usuarios.FirstOrDefault(u => u.id == id)!;
     }
 }
 

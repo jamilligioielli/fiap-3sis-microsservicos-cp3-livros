@@ -1,0 +1,8 @@
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\obj\Debug\net9.0\gerenciamento-livros.csproj.AssemblyReference.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\obj\Debug\net9.0\gerenciamento-livros.GeneratedMSBuildEditorConfig.editorconfig
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\obj\Debug\net9.0\gerenciamento-livros.AssemblyInfoInputs.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\obj\Debug\net9.0\gerenciamento-livros.AssemblyInfo.cs
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\obj\Debug\net9.0\gerenciamento-livros.csproj.CoreCompileInputs.cache
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\obj\Debug\net9.0\gerenciamento-livros.MvcApplicationPartsAssemblyInfo.cs
+C:\Projetos\fiap\fiap-3sis-microsservicos-cp3-livros\gerenciamento-livros\obj\Debug\net9.0\gerenciamento-livros.MvcApplicationPartsAssemblyInfo.cache
